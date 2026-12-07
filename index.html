@@ -28,6 +28,7 @@ textarea{min-height:90px;resize:vertical}
 .mkt-scope label{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
 .mk{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--border);border-radius:999px;padding:4px 10px;cursor:pointer;background:#fff;font-size:13px}
 .mk input{margin:0}.mk:has(input:checked){background:rgba(201,168,76,.18);border-color:var(--gold)}
+.mkt-list input.mk-other{flex:1 0 100%;margin-top:3px;padding:8px 11px;font-size:13.5px}
 .money{display:flex;align-items:stretch;border:1px solid var(--border);border-radius:8px;background:#fff;overflow:hidden}
 .money:focus-within{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,168,76,.15)}
 .money .pre,.money .suf{display:flex;align-items:center;padding:0 11px;color:var(--muted);background:#faf8f4;font-size:14px;white-space:nowrap}
@@ -119,6 +120,7 @@ button{background:var(--gold);color:var(--ink);border:0;border-radius:8px;paddin
      <label class="mk"><input type="checkbox" name="exMktTN" value="Clarksville" /><span>Clarksville</span></label>
      <label class="mk"><input type="checkbox" name="exMktTN" value="Jackson" /><span>Jackson</span></label>
      <label class="mk"><input type="checkbox" name="exMktTN" value="Other" /><span>Elsewhere in Tennessee</span></label>
+     <input type="text" class="mk-other" name="exCityTN" maxlength="200" placeholder="Other cities in Tennessee, separated by commas" aria-label="Other cities in Tennessee" />
    </div>
  </div>
  <div class="mkt">
@@ -131,7 +133,9 @@ button{background:var(--gold);color:var(--ink);border:0;border-radius:8px;paddin
      <label class="mk"><input type="checkbox" name="exMktKY" value="Louisville" /><span>Louisville</span></label>
      <label class="mk"><input type="checkbox" name="exMktKY" value="Lexington" /><span>Lexington</span></label>
      <label class="mk"><input type="checkbox" name="exMktKY" value="Bowling Green" /><span>Bowling Green</span></label>
+     <label class="mk"><input type="checkbox" name="exMktKY" value="Northern Kentucky" /><span>Northern Kentucky</span></label>
      <label class="mk"><input type="checkbox" name="exMktKY" value="Other" /><span>Elsewhere in Kentucky</span></label>
+     <input type="text" class="mk-other" name="exCityKY" maxlength="200" placeholder="Other cities in Kentucky, separated by commas" aria-label="Other cities in Kentucky" />
    </div>
  </div>
  <div class="mkt">
@@ -143,7 +147,11 @@ button{background:var(--gold);color:var(--ink);border:0;border-radius:8px;paddin
    <div class="mkt-list">
      <label class="mk"><input type="checkbox" name="exMktAL" value="Birmingham" /><span>Birmingham</span></label>
      <label class="mk"><input type="checkbox" name="exMktAL" value="Huntsville" /><span>Huntsville</span></label>
+     <label class="mk"><input type="checkbox" name="exMktAL" value="Mobile" /><span>Mobile</span></label>
+     <label class="mk"><input type="checkbox" name="exMktAL" value="Montgomery" /><span>Montgomery</span></label>
+     <label class="mk"><input type="checkbox" name="exMktAL" value="Tuscaloosa" /><span>Tuscaloosa</span></label>
      <label class="mk"><input type="checkbox" name="exMktAL" value="Other" /><span>Elsewhere in Alabama</span></label>
+     <input type="text" class="mk-other" name="exCityAL" maxlength="200" placeholder="Other cities in Alabama, separated by commas" aria-label="Other cities in Alabama" />
    </div>
  </div>
  <h3>Opportunity Zone</h3>
@@ -185,6 +193,7 @@ button{background:var(--gold);color:var(--ink);border:0;border-radius:8px;paddin
      <label class="mk"><input type="checkbox" name="laMktTN" value="Clarksville" /><span>Clarksville</span></label>
      <label class="mk"><input type="checkbox" name="laMktTN" value="Jackson" /><span>Jackson</span></label>
      <label class="mk"><input type="checkbox" name="laMktTN" value="Other" /><span>Elsewhere in Tennessee</span></label>
+     <input type="text" class="mk-other" name="laCityTN" maxlength="200" placeholder="Other cities in Tennessee, separated by commas" aria-label="Other cities in Tennessee" />
    </div>
  </div>
  <div class="mkt">
@@ -197,7 +206,9 @@ button{background:var(--gold);color:var(--ink);border:0;border-radius:8px;paddin
      <label class="mk"><input type="checkbox" name="laMktKY" value="Louisville" /><span>Louisville</span></label>
      <label class="mk"><input type="checkbox" name="laMktKY" value="Lexington" /><span>Lexington</span></label>
      <label class="mk"><input type="checkbox" name="laMktKY" value="Bowling Green" /><span>Bowling Green</span></label>
+     <label class="mk"><input type="checkbox" name="laMktKY" value="Northern Kentucky" /><span>Northern Kentucky</span></label>
      <label class="mk"><input type="checkbox" name="laMktKY" value="Other" /><span>Elsewhere in Kentucky</span></label>
+     <input type="text" class="mk-other" name="laCityKY" maxlength="200" placeholder="Other cities in Kentucky, separated by commas" aria-label="Other cities in Kentucky" />
    </div>
  </div>
  <div class="mkt">
@@ -209,7 +220,11 @@ button{background:var(--gold);color:var(--ink);border:0;border-radius:8px;paddin
    <div class="mkt-list">
      <label class="mk"><input type="checkbox" name="laMktAL" value="Birmingham" /><span>Birmingham</span></label>
      <label class="mk"><input type="checkbox" name="laMktAL" value="Huntsville" /><span>Huntsville</span></label>
+     <label class="mk"><input type="checkbox" name="laMktAL" value="Mobile" /><span>Mobile</span></label>
+     <label class="mk"><input type="checkbox" name="laMktAL" value="Montgomery" /><span>Montgomery</span></label>
+     <label class="mk"><input type="checkbox" name="laMktAL" value="Tuscaloosa" /><span>Tuscaloosa</span></label>
      <label class="mk"><input type="checkbox" name="laMktAL" value="Other" /><span>Elsewhere in Alabama</span></label>
+     <input type="text" class="mk-other" name="laCityAL" maxlength="200" placeholder="Other cities in Alabama, separated by commas" aria-label="Other cities in Alabama" />
    </div>
  </div>
  <h3>Opportunity Zone</h3>
@@ -245,6 +260,7 @@ button{background:var(--gold);color:var(--ink);border:0;border-radius:8px;paddin
  f.priceMinM.addEventListener('input', echoPrice); f.priceMaxM.addEventListener('input', echoPrice);
  function scopes(p){ var o = {}; STATES.forEach(function(st){ var r = f.querySelector('input[name="'+p+'Scope'+st+'"]:checked'); o[st] = r ? r.value : 'entire'; }); return o; }
  function picks(p){ var o = {}; STATES.forEach(function(st){ o[st] = checks(p+'Mkt'+st); }); return o; }
+ function cities(p){ var o = {}; STATES.forEach(function(st){ var e = f.querySelector('input[name="'+p+'City'+st+'"]'); o[st] = e ? e.value : ''; }); return o; }
  f.addEventListener('submit', function(ev){
    ev.preventDefault();
    var err = document.getElementById('err'), btn = document.getElementById('send');
@@ -252,9 +268,9 @@ button{background:var(--gold);color:var(--ink);border:0;border-radius:8px;paddin
    var body = { name: val('name'), company: val('company'), email: val('email'), phone: val('phone'), title: val('title'),
      website2: val('website2'),
      exClass: checks('exClass'), exStrategy: checks('exStrategy'), exType: checks('exType'),
-     exState: checks('exState'), exScope: scopes('ex'), exMarkets: picks('ex'),
+     exState: checks('exState'), exScope: scopes('ex'), exMarkets: picks('ex'), exCities: cities('ex'),
      exOZ: !!f.querySelector('input[name="exOZ"]:checked'), exOther: val('exOther'),
-     laType: checks('laType'), laState: checks('laState'), laScope: scopes('la'), laMarkets: picks('la'),
+     laType: checks('laType'), laState: checks('laState'), laScope: scopes('la'), laMarkets: picks('la'), laCities: cities('la'),
      laOZ: !!f.querySelector('input[name="laOZ"]:checked'),
      unitsMin: val('unitsMin'), unitsMax: val('unitsMax'), priceMinM: val('priceMinM'), priceMaxM: val('priceMaxM'),
      yearMin: val('yearMin'), yearMax: val('yearMax'),
